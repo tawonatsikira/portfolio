@@ -27,16 +27,19 @@
         </nav>
         <!-- Mobile Menu Button -->
         <button id="mobile-menu-btn" class="md:hidden text-black focus:outline-none cursor-pointer">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
             </svg>
         </button>
     </header>
 
     <!-- Mobile Navigation Menu -->
-    <div id="mobile-menu" class="hidden fixed inset-0 z-[60] bg-white/95 backdrop-blur-sm flex-col items-center justify-center gap-8 md:hidden">
+    <div id="mobile-menu"
+        class="hidden fixed inset-0 z-[60] bg-white/95 backdrop-blur-sm flex-col items-center justify-center gap-8 md:hidden">
         <button id="close-menu-btn" class="absolute top-8 right-8 text-black focus:outline-none cursor-pointer">
-            <svg class="w-10 h-10 border-2 border-black p-1 rounded-md hover:bg-black hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <svg class="w-10 h-10 border-2 border-black p-1 rounded-md hover:bg-black hover:text-white transition-colors"
+                fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
             </svg>
         </button>
@@ -47,19 +50,40 @@
     </div>
 
     <!-- Hero Section -->
-    <section class="relative w-full h-screen bg-black flex items-center overflow-hidden">
+    <section class="relative w-full h-screen bg-black flex items-center overflow-hidden group">
         <!-- Background image -->
-        <div class="absolute inset-0 w-full h-full">
-            <img src="img/hero.jpg" alt="Hero Background" class="w-full h-full object-cover grayscale" />
+        <div class="absolute inset-0 w-full h-full overflow-hidden">
+            <img src="img/hero.jpg" alt="Hero Background"
+                class="w-full h-full object-cover grayscale transform transition-transform duration-[2000ms] ease-out group-hover:scale-105" />
+            <!-- Halftone overlay for extra manga feel -->
+            <div class="absolute inset-0 halftone opacity-30 mix-blend-overlay"></div>
         </div>
 
         <!-- Text container mapping to the left blank square of the image -->
         <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-20">
             <div class="md:w-1/2 flex flex-col justify-center items-start">
                 <!-- Using Manga style font, high contrast with black borders and white fill if needed, or blending directly on left pane -->
-                <h1 class="font-manga text-5xl md:text-8xl text-black leading-tight drop-shadow-md mt-16 md:mt-0">
-                    Tawona R<br /> Tsikira
+                <h1 class="font-manga text-5xl md:text-8xl text-black leading-tight drop-shadow-manga mt-16 md:mt-0">
+                    <span class="block opacity-0 animate-slide-up-1">Hi,</span>
+                    <span class="block opacity-0 animate-slide-up-2">my name is</span>
+                    <div class="block opacity-0 inline-flex flex-wrap gap-x-4 gap-y-2 animate-pop-in mt-2 md:mt-4">
+                        <span
+                            class="text-white [-webkit-text-stroke:2px_black] md:[-webkit-text-stroke:4px_black] drop-shadow-[-4px_4px_0_rgba(0,0,0,1)] md:drop-shadow-[-8px_8px_0_rgba(0,0,0,1)] hover:-translate-y-2 hover:rotate-3 transition-transform duration-300 cursor-crosshair inline-block">
+                            Tawona .R.
+                        </span>
+                        <span
+                            class="text-white [-webkit-text-stroke:2px_black] md:[-webkit-text-stroke:4px_black] drop-shadow-[4px_4px_0_rgba(0,0,0,1)] md:drop-shadow-[8px_8px_0_rgba(0,0,0,1)] hover:-translate-y-2 hover:-rotate-3 transition-transform duration-300 cursor-crosshair inline-block">
+                            Tsikira
+                        </span>
+                    </div>
                 </h1>
+
+                <div class="mt-8 opacity-0 animate-slide-up-3">
+                    <div
+                        class="bg-white text-black font-panel font-bold px-6 py-2 border-4 border-black shadow-manga transform -rotate-2 inline-block text-xl md:text-2xl hover:rotate-2 hover:scale-105 transition-all cursor-pointer">
+                        Feast your eyes on this magnificent work of art.... I hope
+                    </div>
+                </div>
             </div>
         </div>
     </section>
