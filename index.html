@@ -25,7 +25,26 @@
             <a href="#projects" class="hover:underline decoration-4 underline-offset-4">Projects</a>
             <a href="#contact" class="hover:underline decoration-4 underline-offset-4">Contact</a>
         </nav>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-black focus:outline-none cursor-pointer">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
     </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 z-[60] bg-white/95 backdrop-blur-sm flex-col items-center justify-center gap-8 md:hidden">
+        <button id="close-menu-btn" class="absolute top-8 right-8 text-black focus:outline-none cursor-pointer">
+            <svg class="w-10 h-10 border-2 border-black p-1 rounded-md hover:bg-black hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        <a href="#about" class="font-manga text-4xl text-black hover:underline decoration-4 mobile-link">About</a>
+        <a href="#tech" class="font-manga text-4xl text-black hover:underline decoration-4 mobile-link">Tech</a>
+        <a href="#projects" class="font-manga text-4xl text-black hover:underline decoration-4 mobile-link">Projects</a>
+        <a href="#contact" class="font-manga text-4xl text-black hover:underline decoration-4 mobile-link">Contact</a>
+    </div>
 
     <!-- Hero Section -->
     <section class="relative w-full h-screen bg-black flex items-center overflow-hidden">
@@ -38,7 +57,7 @@
         <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-20">
             <div class="md:w-1/2 flex flex-col justify-center items-start">
                 <!-- Using Manga style font, high contrast with black borders and white fill if needed, or blending directly on left pane -->
-                <h1 class="font-manga text-6xl md:text-8xl text-black leading-tight drop-shadow-md">
+                <h1 class="font-manga text-5xl md:text-8xl text-black leading-tight drop-shadow-md mt-16 md:mt-0">
                     Tawona R<br /> Tsikira
                 </h1>
             </div>
@@ -46,7 +65,7 @@
     </section>
 
     <!-- About Me -->
-    <section id="about" class="bg-black text-white py-32 px-6 md:px-20 border-b-8 border-white">
+    <section id="about" class="bg-black text-white py-16 md:py-32 px-6 md:px-20 border-b-8 border-white">
         <div class="max-w-6xl mx-auto flex flex-col items-center">
             <div class="w-full border-4 border-white p-2">
                 <div
@@ -57,7 +76,7 @@
                     </div>
 
                     <h2
-                        class="font-manga text-5xl md:text-7xl uppercase inline-block bg-white text-black px-6 py-2 -ml-8 md:-ml-16 shadow-manga-white z-10 self-start">
+                        class="font-manga text-4xl md:text-7xl uppercase inline-block bg-white text-black px-6 py-2 -ml-8 md:-ml-16 shadow-manga-white z-10 self-start">
                         About Me</h2>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 z-10 pt-8">
@@ -95,12 +114,12 @@
     </section>
 
     <!-- Technologies -->
-    <section id="tech" class="bg-white py-32 px-6 md:px-20 relative overflow-hidden border-b-8 border-black">
+    <section id="tech" class="bg-white py-16 md:py-32 px-6 md:px-20 relative overflow-hidden border-b-8 border-black">
         <!-- Halftone subtle bg -->
         <div class="absolute inset-0 halftone opacity-5"></div>
         <div class="max-w-7xl mx-auto relative z-10 flex flex-col gap-16">
             <h2
-                class="font-manga text-5xl md:text-7xl uppercase text-center drop-shadow-lg inline-block bg-black text-white py-2 px-8 mx-auto -skew-x-6">
+                class="font-manga text-4xl md:text-7xl uppercase text-center drop-shadow-lg inline-block bg-black text-white py-2 px-8 mx-auto -skew-x-6">
                 Technologies</h2>
 
             <div class="grid md:grid-cols-2 gap-16">
@@ -166,10 +185,10 @@
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="bg-manga-dark-gray py-32 px-6 md:px-20 text-white border-b-8 border-white">
+    <section id="projects" class="bg-manga-dark-gray py-16 md:py-32 px-6 md:px-20 text-white border-b-8 border-white">
         <div class="max-w-7xl mx-auto flex flex-col gap-12">
             <h2
-                class="font-manga text-5xl md:text-7xl uppercase text-white drop-shadow-md text-center bg-black py-4 px-8 border-4 border-white inline-block mx-auto shadow-manga-white transform rotate-1">
+                class="font-manga text-4xl md:text-7xl uppercase text-white drop-shadow-md text-center bg-black py-4 px-8 border-4 border-white inline-block mx-auto shadow-manga-white transform rotate-1">
                 Projects</h2>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 pt-16">
@@ -306,11 +325,11 @@
     </section>
 
     <!-- Other Stuff -->
-    <section class="bg-white py-32 px-6 border-b-8 border-black overflow-hidden relative">
+    <section class="bg-white py-16 md:py-32 px-6 border-b-8 border-black overflow-hidden relative">
         <div class="absolute inset-0 halftone opacity-10"></div>
         <div class="max-w-4xl mx-auto flex flex-col items-center justify-center text-center relative z-10">
             <h2
-                class="font-manga text-5xl md:text-7xl uppercase text-black mb-14 bg-white p-6 border-8 border-black shadow-manga transform rotate-2">
+                class="font-manga text-4xl md:text-7xl uppercase text-black mb-14 bg-white p-6 border-4 md:border-8 border-black shadow-manga transform rotate-2">
                 Other Stuff I Am Up To
             </h2>
             <a href="#"
@@ -321,11 +340,11 @@
     </section>
 
     <!-- Contact & Footer -->
-    <footer id="contact" class="bg-black text-white py-24 px-6 md:px-20 border-t-[16px] border-white">
+    <footer id="contact" class="bg-black text-white py-16 md:py-24 px-6 md:px-20 border-t-[16px] border-white">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-16 relative">
             <div class="flex flex-col gap-6 w-full md:w-1/2">
                 <h2
-                    class="font-manga text-6xl uppercase bg-white text-black px-6 py-2 inline-block -ml-4 shadow-manga-white transform -rotate-2 self-start border-4 border-black mb-6">
+                    class="font-manga text-4xl md:text-6xl uppercase bg-white text-black px-6 py-2 inline-block -ml-4 shadow-manga-white transform -rotate-2 self-start border-4 border-black mb-6">
                     Contact</h2>
                 <div
                     class="flex flex-col gap-6 text-xl bg-manga-dark-gray p-8 border-4 border-white shadow-manga-white">
@@ -357,7 +376,7 @@
             <div class="w-full md:w-1/2 flex justify-end md:items-end flex-col h-full mt-10 md:mt-0">
                 <div class="text-right">
                     <p
-                        class="font-manga text-4xl text-white mb-6 transform rotate-2 inline-block border-2 border-white p-4">
+                        class="font-manga text-3xl md:text-4xl text-white mb-6 transform rotate-2 inline-block border-2 border-white p-4">
                         Code is Poetry</p>
                     <div class="text-gray-500 font-bold tracking-widest uppercase mt-10 md:mt-32">
                         © 2026 Tawona Tsikira. All rights reserved.
