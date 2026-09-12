@@ -5,6 +5,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tawona R Tsikira | Portfolio</title>
+    <meta name="description"
+        content="Tawona R Tsikira — computer science student at NUST (Zimbabwe) and freelance developer. Java/Spring Boot, React/TypeScript, Android." />
     <script src="https://cdn.tailwindcss.com"></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&family=Inter:wght@400;500;700;900&display=swap"
@@ -26,7 +28,8 @@
             <a href="#contact" class="hover:underline decoration-4 underline-offset-4">Contact</a>
         </nav>
         <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" class="md:hidden text-black focus:outline-none cursor-pointer">
+        <button id="mobile-menu-btn" class="md:hidden text-black focus:outline-none cursor-pointer"
+            aria-label="Open menu">
             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                 xmlns="http://www.w3.org/2000/svg">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
@@ -37,7 +40,8 @@
     <!-- Mobile Navigation Menu -->
     <div id="mobile-menu"
         class="hidden fixed inset-0 z-[60] bg-white/95 backdrop-blur-sm flex-col items-center justify-center gap-8 md:hidden">
-        <button id="close-menu-btn" class="absolute top-8 right-8 text-black focus:outline-none cursor-pointer">
+        <button id="close-menu-btn" class="absolute top-8 right-8 text-black focus:outline-none cursor-pointer"
+            aria-label="Close menu">
             <svg class="w-10 h-10 border-2 border-black p-1 rounded-md hover:bg-black hover:text-white transition-colors"
                 fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
@@ -49,7 +53,8 @@
         <a href="#contact" class="font-manga text-4xl text-black hover:underline decoration-4 mobile-link">Contact</a>
     </div>
 
-    <!-- Hero Section -->
+    <!-- Hero Section — deliberately unmarked for the ink field: the hero should
+         hold attention on its own. -->
     <section class="relative w-full h-screen bg-black flex items-center overflow-hidden group">
         <!-- Background image -->
         <div class="absolute inset-0 w-full h-full overflow-hidden">
@@ -62,7 +67,6 @@
         <!-- Text container mapping to the left blank square of the image -->
         <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-20">
             <div class="md:w-1/2 flex flex-col justify-center items-start">
-                <!-- Using Manga style font, high contrast with black borders and white fill if needed, or blending directly on left pane -->
                 <h1 class="font-manga text-5xl md:text-8xl text-black leading-tight drop-shadow-manga mt-16 md:mt-0">
                     <span class="block opacity-0 animate-slide-up-1">Hi,</span>
                     <span class="block opacity-0 animate-slide-up-2">my name is</span>
@@ -89,47 +93,62 @@
     </section>
 
     <!-- About Me -->
-    <section id="about" class="bg-black text-white py-16 md:py-32 px-6 md:px-20 border-b-8 border-white">
+    <section id="about" data-ink="dots"
+        class="bg-black text-white py-16 md:py-32 px-6 md:px-20 border-b-8 border-white">
         <div class="max-w-6xl mx-auto flex flex-col items-center">
+            <div class="w-full mp-eyebrow text-white">
+                <span>01</span><span>Who is this guy</span>
+            </div>
             <div class="w-full border-4 border-white p-2">
                 <div
                     class="border-2 border-dashed border-white p-8 md:p-16 flex flex-col gap-8 relative overflow-hidden">
                     <!-- decorative halftones -->
-                    <div class="absolute top-0 right-0 w-32 h-32 opacity-20"
-                        style="background-image: radial-gradient(#fff 20%, transparent 20%), radial-gradient(#fff 20%, transparent 20%); background-position: 0 0, 4px 4px; background-size: 8px 8px;">
+                    <div class="absolute top-0 right-0 w-32 h-32 opacity-20 halftone-inverse tone-drift"></div>
+
+                    <div data-reveal="stamp" data-reveal-exit="tone" class="self-start z-10">
+                        <h2
+                            class="font-manga text-4xl md:text-7xl uppercase inline-block bg-white text-black px-6 py-2 -ml-8 md:-ml-16 shadow-manga-white">
+                            About Me</h2>
                     </div>
 
-                    <h2
-                        class="font-manga text-4xl md:text-7xl uppercase inline-block bg-white text-black px-6 py-2 -ml-8 md:-ml-16 shadow-manga-white z-10 self-start">
-                        About Me</h2>
-
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 z-10 pt-8">
-                        <div
-                            class="border-4 border-white p-6 bg-manga-dark-gray transform -rotate-1 hover:rotate-0 transition-transform">
-                            <p class="text-xl md:text-2xl font-bold leading-relaxed">
-                                My name is <span class="font-manga text-3xl">Tawona Tsikira</span>, I am a student from
-                                the university of science and technology (NUST) studying computer science.
-                            </p>
+                        <div data-reveal="slam" data-reveal-delay="0">
+                            <div
+                                class="h-full border-4 border-white p-6 bg-manga-dark-gray transform -rotate-1 hover:rotate-0 transition-transform">
+                                <p class="text-xl md:text-2xl font-bold leading-relaxed">
+                                    My name is <span class="font-manga text-3xl">Tawona Tsikira</span>, I am a student
+                                    from
+                                    the university of science and technology (NUST) studying computer science.
+                                </p>
+                            </div>
                         </div>
-                        <div
-                            class="border-4 border-white p-6 bg-black transform translate-y-4 hover:-translate-y-2 transition-transform">
-                            <p class="text-xl md:text-2xl font-bold leading-relaxed text-gray-300">
-                                I am an extremely passionate programmer who is just in love with the field of computer
-                                science.
-                            </p>
+                        <div data-reveal="slam" data-reveal-delay="110">
+                            <div
+                                class="h-full border-4 border-white p-6 bg-black transform translate-y-4 hover:-translate-y-2 transition-transform">
+                                <p class="text-xl md:text-2xl font-bold leading-relaxed text-gray-300">
+                                    I am an extremely passionate programmer who is just in love with the field of
+                                    computer
+                                    science.
+                                </p>
+                            </div>
                         </div>
-                        <div
-                            class="md:col-span-2 border-4 border-white p-8 bg-white text-black mt-4 shadow-manga-white transform rotate-1 hover:rotate-0 transition-transform">
-                            <p class="text-xl md:text-2xl font-bold leading-relaxed mb-4">
-                                My favourite subfields are <span
-                                    class="bg-black text-white px-3 py-1 ml-1 rounded">operating systems</span>, <span
-                                    class="bg-black text-white px-3 py-1 mx-1 rounded">computer hardware</span> and
-                                <span class="bg-black text-white px-3 py-1 ml-1 rounded">Machine Learning</span>.
-                            </p>
-                            <p class="text-xl md:text-2xl font-bold leading-relaxed">
-                                I work mostly as a freelance developer building independent projects I feel passionate
-                                about and sometimes contracted to develop systems for small companies and businesses.
-                            </p>
+                        <div data-reveal="slam" data-reveal-delay="220" class="md:col-span-2 mt-4">
+                            <div
+                                class="border-4 border-white p-8 bg-white text-black shadow-manga-white transform rotate-1 hover:rotate-0 transition-transform">
+                                <p class="text-xl md:text-2xl font-bold leading-relaxed mb-4">
+                                    My favourite subfields are <span
+                                        class="bg-black text-white px-3 py-1 ml-1 rounded">operating systems</span>,
+                                    <span class="bg-black text-white px-3 py-1 mx-1 rounded">computer hardware</span>
+                                    and
+                                    <span class="bg-black text-white px-3 py-1 ml-1 rounded">Machine Learning</span>.
+                                </p>
+                                <p class="text-xl md:text-2xl font-bold leading-relaxed">
+                                    I work mostly as a freelance developer building independent projects I feel
+                                    passionate
+                                    about and sometimes contracted to develop systems for small companies and
+                                    businesses.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -138,210 +157,329 @@
     </section>
 
     <!-- Technologies -->
-    <section id="tech" class="bg-white py-16 md:py-32 px-6 md:px-20 relative overflow-hidden border-b-8 border-black">
+    <section id="tech" data-ink="stipple"
+        class="bg-white py-16 md:py-32 px-6 md:px-20 relative overflow-hidden border-b-8 border-black">
         <!-- Halftone subtle bg -->
         <div class="absolute inset-0 halftone opacity-5"></div>
         <div class="max-w-7xl mx-auto relative z-10 flex flex-col gap-16">
-            <h2
-                class="font-manga text-4xl md:text-7xl uppercase text-center drop-shadow-lg inline-block bg-black text-white py-2 px-8 mx-auto -skew-x-6">
-                Technologies</h2>
+            <div class="mp-eyebrow text-black">
+                <span>02</span><span>What I build with</span>
+            </div>
+
+            <div data-reveal="stamp" data-reveal-exit="tone" class="mx-auto">
+                <h2
+                    class="font-manga text-4xl md:text-7xl uppercase text-center drop-shadow-lg inline-block bg-black text-white py-2 px-8 -skew-x-6">
+                    Technologies</h2>
+            </div>
 
             <div class="grid md:grid-cols-2 gap-16">
                 <!-- Deepest Expertise -->
                 <div class="flex flex-col gap-6">
-                    <h3
-                        class="font-manga text-3xl md:text-4xl uppercase bg-black text-white px-6 py-3 inline-block shadow-manga border-4 border-black self-start">
-                        Deepest Expertise</h3>
-                    <p class="font-bold text-gray-800 text-xl font-panel mb-4 bg-white/80 p-2 border-l-4 border-black">
+                    <div data-reveal="slam" class="self-start">
+                        <h3
+                            class="font-manga text-3xl md:text-4xl uppercase bg-black text-white px-6 py-3 inline-block shadow-manga border-4 border-black">
+                            Deepest Expertise</h3>
+                    </div>
+                    <p
+                        class="font-bold text-gray-800 text-xl font-panel mb-4 bg-white/80 p-2 border-l-4 border-black">
                         These are the technologies I use daily and have the deepest expertise in.</p>
 
                     <div class="space-y-6">
-                        <div
-                            class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
-                            <span class="font-black text-2xl mb-2 tracking-widest uppercase">Backend</span>
-                            <span class="font-manga text-3xl">Java / Spring Boot</span>
+                        <div data-reveal="slam" data-reveal-delay="0">
+                            <div
+                                class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
+                                <span class="font-black text-2xl mb-2 tracking-widest uppercase">Backend</span>
+                                <span class="font-manga text-3xl">Java / Spring Boot</span>
+                            </div>
                         </div>
-                        <div
-                            class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
-                            <span class="font-black text-2xl mb-2 tracking-widest uppercase">Frontend</span>
-                            <span class="font-manga text-3xl">React / TypeScript</span>
+                        <div data-reveal="slam" data-reveal-delay="100">
+                            <div
+                                class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
+                                <span class="font-black text-2xl mb-2 tracking-widest uppercase">Frontend</span>
+                                <span class="font-manga text-3xl">React / TypeScript</span>
+                            </div>
                         </div>
-                        <div
-                            class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
-                            <span class="font-black text-2xl mb-2 tracking-widest uppercase">Databases</span>
-                            <span class="font-manga text-3xl">MySQL / MongoDB</span>
+                        <div data-reveal="slam" data-reveal-delay="200">
+                            <div
+                                class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
+                                <span class="font-black text-2xl mb-2 tracking-widest uppercase">Databases</span>
+                                <span class="font-manga text-3xl">MySQL / MongoDB</span>
+                            </div>
                         </div>
-                        <div
-                            class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
-                            <span class="font-black text-2xl mb-2 tracking-widest uppercase">Mobile</span>
-                            <span class="font-manga text-3xl">Android Java / React Native</span>
+                        <div data-reveal="slam" data-reveal-delay="300">
+                            <div
+                                class="border-4 border-black p-6 rounded-2xl shadow-manga bg-white flex flex-col transform hover:-translate-y-1 transition-transform">
+                                <span class="font-black text-2xl mb-2 tracking-widest uppercase">Mobile</span>
+                                <span class="font-manga text-3xl">Android Java / React Native</span>
+                            </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Experience In -->
                 <div class="flex flex-col gap-6 md:pt-20">
-                    <h3
-                        class="font-manga text-3xl md:text-4xl uppercase bg-black text-white px-6 py-3 self-start shadow-manga border-4 border-black">
-                        Also Have Experience In</h3>
+                    <div data-reveal="slam" class="self-start">
+                        <h3
+                            class="font-manga text-3xl md:text-4xl uppercase bg-black text-white px-6 py-3 shadow-manga border-4 border-black">
+                            Also Have Experience In</h3>
+                    </div>
                     <p class="font-bold text-gray-800 text-xl font-panel mb-4">Languages &amp; Frameworks:</p>
                     <div class="flex flex-wrap gap-6 mt-4">
                         <!-- Horizontal list with glassmorphism buttons -->
-                        <div
-                            class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
-                            C#</div>
-                        <div
-                            class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
-                            PHP</div>
-                        <div
-                            class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
-                            Python</div>
-                        <div
-                            class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
-                            Django</div>
-                        <div
-                            class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
-                            Express.js</div>
+                        <div data-reveal="stamp" data-reveal-delay="0">
+                            <div
+                                class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
+                                C#</div>
+                        </div>
+                        <div data-reveal="stamp" data-reveal-delay="90">
+                            <div
+                                class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
+                                PHP</div>
+                        </div>
+                        <div data-reveal="stamp" data-reveal-delay="180">
+                            <div
+                                class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
+                                Python</div>
+                        </div>
+                        <div data-reveal="stamp" data-reveal-delay="270">
+                            <div
+                                class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
+                                Django</div>
+                        </div>
+                        <div data-reveal="stamp" data-reveal-delay="360">
+                            <div
+                                class="glass-dark px-8 py-4 rounded-full text-black font-manga border-4 border-black backdrop-blur-md hover:bg-black hover:text-white transition-colors cursor-default text-2xl shadow-manga">
+                                Express.js</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="bg-manga-dark-gray py-16 md:py-32 px-6 md:px-20 text-white border-b-8 border-white">
-        <div class="max-w-7xl mx-auto flex flex-col gap-12">
-            <h2
-                class="font-manga text-4xl md:text-7xl uppercase text-white drop-shadow-md text-center bg-black py-4 px-8 border-4 border-white inline-block mx-auto shadow-manga-white transform rotate-1">
-                Projects</h2>
+    <!-- Projects — a comic page, not a card grid. Panels vary in ground, size and
+         weight; a splash panel spans 7 or 12 columns, standard panels 4 or 5. -->
+    <section id="projects" data-ink="lines"
+        class="bg-manga-dark-gray py-16 md:py-32 px-6 md:px-20 text-white border-b-8 border-white relative overflow-hidden">
+        <div class="absolute inset-0 halftone-inverse opacity-[0.07] tone-drift pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto flex flex-col gap-12 relative z-10">
+            <div class="mp-eyebrow text-white">
+                <span>03</span><span>Selected work</span>
+            </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 pt-16">
-                <!-- Project Card: UniFind -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        1</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">UniFind</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        A centralized higher education directory providing students with clear information on
-                        universities across Zimbabwe.
-                    </p>
+            <div data-reveal="stamp" data-reveal-tilt="1" data-reveal-exit="tone" class="mx-auto relative">
+                <span aria-hidden="true" class="halftone-dense-inverse pointer-events-none absolute opacity-[0.22]"
+                    style="left:-2.5rem;top:-2.5rem;width:calc(100% + 5rem);height:calc(100% + 5rem);clip-path:var(--mp-burst);"></span>
+                <h2
+                    class="relative font-manga text-4xl md:text-7xl uppercase text-white text-center bg-black py-4 px-8 border-4 border-white inline-block shadow-manga-white">
+                    Projects</h2>
+            </div>
+
+            <div class="grid grid-cols-12 gap-5 items-stretch pt-8">
+
+                <!-- 01 — UniFind (splash, 7 cols) -->
+                <div data-reveal="ink" data-reveal-delay="0" class="col-span-12 md:col-span-7 min-w-0">
+                    <article class="case-panel case-panel--splash">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines-inverse"></div>
+                        <span aria-hidden="true" class="case-panel__watermark">01</span>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">01</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">UniFind</span>
+                                <span aria-hidden="true" class="echo-b">UniFind</span>
+                                <span class="echo-main">UniFind</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            A centralized higher education directory providing students with clear information on
+                            universities across Zimbabwe.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: Renaissance -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        2</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">Renaissance</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        A church management platform designed for operations, membership tracking, and financial
-                        transparency.
-                    </p>
+                <!-- 02 — Renaissance (splash, 5 cols, white ground) -->
+                <div data-reveal="slam" data-reveal-delay="80" class="col-span-12 md:col-span-5 min-w-0">
+                    <article class="case-panel case-panel--splash case-panel--base">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines"></div>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">02</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">Renaissance</span>
+                                <span aria-hidden="true" class="echo-b">Renaissance</span>
+                                <span class="echo-main">Renaissance</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            A church management platform designed for operations, membership tracking, and financial
+                            transparency.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: Workbench -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        3</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">Workbench</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        A real-time project tracker enabling seamless communication between developers and clients.
-                    </p>
+                <!-- 03 — Hymail (splash, full bleed across the page) -->
+                <div data-reveal="slam" data-reveal-delay="160" class="col-span-12 min-w-0">
+                    <article class="case-panel case-panel--splash">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines-inverse"></div>
+                        <span aria-hidden="true" class="case-panel__watermark">03</span>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">03</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">Hymail</span>
+                                <span aria-hidden="true" class="echo-b">Hymail</span>
+                                <span class="echo-main">Hymail</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            An intuitive online email client designed for efficient mailbox management and rapid search.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: Hymail -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        4</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">Hymail</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        An intuitive online email client designed for efficient mailbox management and rapid search.
-                    </p>
+                <!-- 04 — Workbench (standard, 5 cols) -->
+                <div data-reveal="slam" data-reveal-delay="240" class="col-span-12 md:col-span-5 min-w-0">
+                    <article class="case-panel">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines-inverse"></div>
+                        <span aria-hidden="true" class="case-panel__watermark">04</span>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">04</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">Workbench</span>
+                                <span aria-hidden="true" class="echo-b">Workbench</span>
+                                <span class="echo-main">Workbench</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            A real-time project tracker enabling seamless communication between developers and clients.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: Anti-Poaching -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        5</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">Anti-Poaching</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        A platform dedicated to raising awareness against wildlife trafficking and poaching activity.
-                    </p>
+                <!-- 05 — Anti-Poaching (standard, 7 cols, white ground, off-axis) -->
+                <div data-reveal="slam" data-reveal-delay="320" data-reveal-tilt="-0.6"
+                    class="col-span-12 md:col-span-7 min-w-0">
+                    <article class="case-panel case-panel--base">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines"></div>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">05</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">Anti-Poaching</span>
+                                <span aria-hidden="true" class="echo-b">Anti-Poaching</span>
+                                <span class="echo-main">Anti-Poaching</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            A platform dedicated to raising awareness against wildlife trafficking and poaching
+                            activity.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: Novate -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        6</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">Novate</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        Ensuring responsible device use within schools while prioritising and protecting student
-                        privacy.
-                    </p>
+                <!-- 06 — Novate (standard, 4 cols) -->
+                <div data-reveal="slam" data-reveal-delay="400" class="col-span-12 md:col-span-4 min-w-0">
+                    <article class="case-panel">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines-inverse"></div>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">06</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">Novate</span>
+                                <span aria-hidden="true" class="echo-b">Novate</span>
+                                <span class="echo-main">Novate</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            Ensuring responsible device use within schools while prioritising and protecting student
+                            privacy.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: Zap Music -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative lg:col-start-1 lg:col-end-2">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        7</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">Zap Music</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        An online streaming platform for sharing music for underground artists. One of my older
-                        favourite builds.
-                    </p>
+                <!-- 07 — Zap Music (standard, 4 cols, white ground) -->
+                <div data-reveal="slam" data-reveal-delay="480" class="col-span-12 md:col-span-4 min-w-0">
+                    <article class="case-panel case-panel--base">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines"></div>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">07</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">Zap Music</span>
+                                <span aria-hidden="true" class="echo-b">Zap Music</span>
+                                <span class="echo-main">Zap Music</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            An online streaming platform for sharing music for underground artists. One of my older
+                            favourite builds.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Project Card: CBoard -->
-                <div
-                    class="glass border-2 border-white/30 p-8 rounded-3xl hover:-translate-y-4 transition-transform duration-300 shadow-[0_8px_32px_0_rgba(255,255,255,0.1)] relative lg:col-start-2 lg:col-end-3">
-                    <div
-                        class="absolute -top-6 left-6 w-14 h-14 bg-white text-black font-manga flex items-center justify-center rounded-full text-3xl shadow-manga-white border-4 border-black">
-                        8</div>
-                    <h3 class="font-manga text-3xl mb-4 mt-4">CBoard</h3>
-                    <p class="text-gray-300 text-lg font-bold leading-relaxed">
-                        An android keyboard app I made when I didn't have a laptop but had two phones. It allowed me to
-                        use one phone as a keyboard for my laptop.
-                    </p>
+                <!-- 08 — CBoard (standard, 4 cols) -->
+                <div data-reveal="slam" data-reveal-delay="560" class="col-span-12 md:col-span-4 min-w-0">
+                    <article class="case-panel">
+                        <div aria-hidden="true" class="case-panel__hatch crosshatch-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__tone halftone-dense-inverse"></div>
+                        <div aria-hidden="true" class="case-panel__lines speedlines-inverse"></div>
+                        <span aria-hidden="true" class="case-panel__watermark">08</span>
+                        <header class="case-panel__head">
+                            <span class="case-panel__index">08</span>
+                            <h3 class="case-panel__title">
+                                <span aria-hidden="true" class="echo-a">CBoard</span>
+                                <span aria-hidden="true" class="echo-b">CBoard</span>
+                                <span class="echo-main">CBoard</span>
+                            </h3>
+                        </header>
+                        <p class="case-panel__blurb">
+                            An android keyboard app I made when I didn't have a laptop but had two phones. It allowed me
+                            to use one phone as a keyboard for my laptop.
+                        </p>
+                    </article>
                 </div>
 
             </div>
 
+            <!-- Research -->
             <div class="mt-20 border-4 border-white p-6 relative">
-                <div
-                    class="absolute -top-8 left-8 bg-black px-6 py-2 border-4 border-white shadow-manga-white transform -rotate-2">
-                    <h3 class="font-manga text-4xl uppercase text-white">Research</h3>
+                <div data-reveal="stamp" data-reveal-tilt="-2" class="absolute -top-8 left-8">
+                    <div class="bg-black px-6 py-2 border-4 border-white shadow-manga-white">
+                        <h3 class="font-manga text-4xl uppercase text-white">Research</h3>
+                    </div>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-10 pt-10">
                     <!-- Research Card 1 -->
-                    <div
-                        class="bg-white text-black p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 shadow-manga border-4 border-black">
-                        <h4 class="font-manga text-3xl mb-4">Corpus CV Matcher</h4>
-                        <p class="font-bold text-gray-800 leading-relaxed text-lg">
-                            Using linear algebra, this is a group project we made to better understand natural language
-                            processing, ML, and AI, leveraging what we had learnt in class to build a system capable of
-                            accepting and finding the best CV given a model CV and specific job requirements.
-                        </p>
+                    <div data-reveal="shutter" data-reveal-delay="120" class="text-black">
+                        <div
+                            class="bg-white text-black p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 shadow-manga border-4 border-black">
+                            <h4 class="font-manga text-3xl mb-4">Corpus CV Matcher</h4>
+                            <p class="font-bold text-gray-800 leading-relaxed text-lg">
+                                Using linear algebra, this is a group project we made to better understand natural
+                                language processing, ML, and AI, leveraging what we had learnt in class to build a
+                                system capable of accepting and finding the best CV given a model CV and specific job
+                                requirements.
+                            </p>
+                        </div>
                     </div>
                     <!-- Research Card 2 -->
-                    <div
-                        class="bg-white text-black p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 shadow-manga border-4 border-black">
-                        <h4 class="font-manga text-3xl mb-4">Bank Token System</h4>
-                        <p class="font-bold text-gray-800 leading-relaxed text-lg">
-                            Another research project focused on creating a robust system.
-                        </p>
+                    <div data-reveal="shutter" data-reveal-delay="260" class="text-black">
+                        <div
+                            class="bg-white text-black p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 shadow-manga border-4 border-black">
+                            <h4 class="font-manga text-3xl mb-4">Bank Token System</h4>
+                            <p class="font-bold text-gray-800 leading-relaxed text-lg">
+                                Another research project focused on creating a robust system.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -349,59 +487,73 @@
     </section>
 
     <!-- Other Stuff -->
-    <section class="bg-white py-16 md:py-32 px-6 border-b-8 border-black overflow-hidden relative">
+    <section data-ink="stipple" class="bg-white py-16 md:py-32 px-6 border-b-8 border-black overflow-hidden relative">
         <div class="absolute inset-0 halftone opacity-10"></div>
         <div class="max-w-4xl mx-auto flex flex-col items-center justify-center text-center relative z-10">
-            <h2
-                class="font-manga text-4xl md:text-7xl uppercase text-black mb-14 bg-white p-6 border-4 md:border-8 border-black shadow-manga transform rotate-2">
-                Other Stuff I Am Up To
-            </h2>
-            <a href="#"
-                class="glass-dark px-12 py-6 rounded-full text-black bg-white/80 border-4 border-black font-manga text-3xl uppercase tracking-widest hover:bg-black hover:text-white transition-all transform hover:scale-105 shadow-manga">
-                Explore More
-            </a>
+            <div data-reveal="tone" class="mb-14">
+                <h2
+                    class="font-manga text-4xl md:text-7xl uppercase text-black bg-white p-6 border-4 md:border-8 border-black shadow-manga transform rotate-2">
+                    Other Stuff I Am Up To
+                </h2>
+            </div>
+            <div data-reveal="stamp" data-reveal-delay="200">
+                <a href="#"
+                    class="inline-block glass-dark px-12 py-6 rounded-full text-black bg-white/80 border-4 border-black font-manga text-3xl uppercase tracking-widest hover:bg-black hover:text-white transition-all transform hover:scale-105 shadow-manga">
+                    Explore More
+                </a>
+            </div>
         </div>
     </section>
 
     <!-- Contact & Footer -->
-    <footer id="contact" class="bg-black text-white py-16 md:py-24 px-6 md:px-20 border-t-[16px] border-white">
+    <footer id="contact" data-ink="tone"
+        class="bg-black text-white py-16 md:py-24 px-6 md:px-20 border-t-[16px] border-white">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-16 relative">
             <div class="flex flex-col gap-6 w-full md:w-1/2">
-                <h2
-                    class="font-manga text-4xl md:text-6xl uppercase bg-white text-black px-6 py-2 inline-block -ml-4 shadow-manga-white transform -rotate-2 self-start border-4 border-black mb-6">
-                    Contact</h2>
-                <div
-                    class="flex flex-col gap-6 text-xl bg-manga-dark-gray p-8 border-4 border-white shadow-manga-white">
-                    <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
-                        <span class="font-black uppercase tracking-widest w-28 text-gray-400">Name:</span>
-                        <span class="font-manga text-2xl tracking-wider">Tawona Tsikira</span>
-                    </div>
-                    <hr class="border-gray-700" />
-                    <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
-                        <span class="font-black uppercase tracking-widest w-28 text-gray-400">Email:</span>
-                        <a href="mailto:tawonatsikira@gmail.com"
-                            class="font-bold hover:text-gray-300 underline decoration-2 underline-offset-4">tawonatsikira@gmail.com</a>
-                    </div>
-                    <hr class="border-gray-700" />
-                    <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
-                        <span class="font-black uppercase tracking-widest w-28 text-gray-400">GitHub:</span>
-                        <a href="https://github.com/tawonatsikira" target="_blank"
-                            class="font-bold hover:text-gray-300 underline decoration-2 underline-offset-4">github.com/tawonatsikira</a>
-                    </div>
-                    <hr class="border-gray-700" />
-                    <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
-                        <span class="font-black uppercase tracking-widest w-28 text-gray-400">LinkedIn:</span>
-                        <a href="https://linkedin.com/in/tawona-tsikira" target="_blank"
-                            class="font-bold hover:text-gray-300 underline decoration-2 underline-offset-4">linkedin.com/in/tawona-tsikira</a>
+                <div class="mp-eyebrow text-white">
+                    <span>04</span><span>Say hello</span>
+                </div>
+                <div data-reveal="stamp" data-reveal-tilt="-2" class="self-start mb-6">
+                    <h2
+                        class="font-manga text-4xl md:text-6xl uppercase bg-white text-black px-6 py-2 inline-block -ml-4 shadow-manga-white border-4 border-black">
+                        Contact</h2>
+                </div>
+                <div data-reveal="slam" data-reveal-delay="120">
+                    <div
+                        class="flex flex-col gap-6 text-xl bg-manga-dark-gray p-8 border-4 border-white shadow-manga-white">
+                        <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
+                            <span class="font-black uppercase tracking-widest w-28 text-gray-400">Name:</span>
+                            <span class="font-manga text-2xl tracking-wider">Tawona Tsikira</span>
+                        </div>
+                        <hr class="border-gray-700" />
+                        <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
+                            <span class="font-black uppercase tracking-widest w-28 text-gray-400">Email:</span>
+                            <a href="mailto:tawonatsikira@gmail.com"
+                                class="font-bold hover:text-gray-300 underline decoration-2 underline-offset-4">tawonatsikira@gmail.com</a>
+                        </div>
+                        <hr class="border-gray-700" />
+                        <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
+                            <span class="font-black uppercase tracking-widest w-28 text-gray-400">GitHub:</span>
+                            <a href="https://github.com/tawonatsikira" target="_blank" rel="noopener"
+                                class="font-bold hover:text-gray-300 underline decoration-2 underline-offset-4">github.com/tawonatsikira</a>
+                        </div>
+                        <hr class="border-gray-700" />
+                        <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
+                            <span class="font-black uppercase tracking-widest w-28 text-gray-400">LinkedIn:</span>
+                            <a href="https://linkedin.com/in/tawona-tsikira" target="_blank" rel="noopener"
+                                class="font-bold hover:text-gray-300 underline decoration-2 underline-offset-4">linkedin.com/in/tawona-tsikira</a>
+                        </div>
                     </div>
                 </div>
             </div>
 
             <div class="w-full md:w-1/2 flex justify-end md:items-end flex-col h-full mt-10 md:mt-0">
                 <div class="text-right">
-                    <p
-                        class="font-manga text-3xl md:text-4xl text-white mb-6 transform rotate-2 inline-block border-2 border-white p-4">
-                        Code is Poetry</p>
+                    <div data-reveal="lines" data-reveal-delay="200" class="inline-block text-white">
+                        <p
+                            class="font-manga text-3xl md:text-4xl text-white mb-6 transform rotate-2 inline-block border-2 border-white p-4">
+                            Code is Poetry</p>
+                    </div>
                     <div class="text-gray-500 font-bold tracking-widest uppercase mt-10 md:mt-32">
                         © 2026 Tawona Tsikira. All rights reserved.
                     </div>
